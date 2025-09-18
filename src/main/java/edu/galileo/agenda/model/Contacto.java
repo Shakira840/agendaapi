@@ -1,7 +1,7 @@
 package edu.galileo.agenda.model;
 
 import lombok.Data;
-import javax.persistence.*;
+import jakarta.persistence.*;
 
 @Entity
 @Table(name = "Contacto")
